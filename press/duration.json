@@ -1,0 +1,548 @@
+{
+  "unit": "minutes",
+  "seconds": {
+    "court": 45,
+    "page": 15,
+    "epilogue": 30,
+    "intro": 2,
+    "finale": 2.45,
+    "reward": 8
+  },
+  "dreamUnit": "seconds",
+  "dreams": {
+    "stack": {
+      "normal": 42.45,
+      "wild": 42.45
+    },
+    "rocket": {
+      "normal": 42.45,
+      "wild": 42.45
+    },
+    "socks": {
+      "normal": 42.45,
+      "wild": 42.45
+    },
+    "balloon": {
+      "normal": 42.45,
+      "wild": 42.45
+    },
+    "disco": {
+      "normal": 42.45,
+      "wild": 42.45
+    },
+    "simon": {
+      "normal": 42.45,
+      "wild": 42.45
+    },
+    "medley": {
+      "normal": 52.25,
+      "wild": 60.45
+    }
+  },
+  "profiles": {
+    "pressé": {
+      "median": 58.5,
+      "p10": 58.5,
+      "p90": 58.5,
+      "sessionMedian": 4,
+      "runs": [
+        {
+          "seed": 1,
+          "activeSeconds": 3450,
+          "visits": 0,
+          "pages": 0,
+          "epilogues": 2,
+          "totalMinutes": 58.5
+        },
+        {
+          "seed": 2,
+          "activeSeconds": 3450,
+          "visits": 0,
+          "pages": 0,
+          "epilogues": 2,
+          "totalMinutes": 58.5
+        },
+        {
+          "seed": 3,
+          "activeSeconds": 3450,
+          "visits": 0,
+          "pages": 0,
+          "epilogues": 2,
+          "totalMinutes": 58.5
+        },
+        {
+          "seed": 4,
+          "activeSeconds": 3450,
+          "visits": 0,
+          "pages": 0,
+          "epilogues": 2,
+          "totalMinutes": 58.5
+        },
+        {
+          "seed": 5,
+          "activeSeconds": 3450,
+          "visits": 0,
+          "pages": 0,
+          "epilogues": 2,
+          "totalMinutes": 58.5
+        },
+        {
+          "seed": 6,
+          "activeSeconds": 3450,
+          "visits": 0,
+          "pages": 0,
+          "epilogues": 2,
+          "totalMinutes": 58.5
+        },
+        {
+          "seed": 7,
+          "activeSeconds": 3450,
+          "visits": 0,
+          "pages": 0,
+          "epilogues": 2,
+          "totalMinutes": 58.5
+        },
+        {
+          "seed": 8,
+          "activeSeconds": 3450,
+          "visits": 0,
+          "pages": 0,
+          "epilogues": 2,
+          "totalMinutes": 58.5
+        },
+        {
+          "seed": 9,
+          "activeSeconds": 3450,
+          "visits": 0,
+          "pages": 0,
+          "epilogues": 2,
+          "totalMinutes": 58.5
+        },
+        {
+          "seed": 10,
+          "activeSeconds": 3450,
+          "visits": 0,
+          "pages": 0,
+          "epilogues": 2,
+          "totalMinutes": 58.5
+        },
+        {
+          "seed": 11,
+          "activeSeconds": 3450,
+          "visits": 0,
+          "pages": 0,
+          "epilogues": 2,
+          "totalMinutes": 58.5
+        },
+        {
+          "seed": 12,
+          "activeSeconds": 3450,
+          "visits": 0,
+          "pages": 0,
+          "epilogues": 2,
+          "totalMinutes": 58.5
+        },
+        {
+          "seed": 13,
+          "activeSeconds": 3450,
+          "visits": 0,
+          "pages": 0,
+          "epilogues": 2,
+          "totalMinutes": 58.5
+        },
+        {
+          "seed": 14,
+          "activeSeconds": 3450,
+          "visits": 0,
+          "pages": 0,
+          "epilogues": 2,
+          "totalMinutes": 58.5
+        },
+        {
+          "seed": 15,
+          "activeSeconds": 3450,
+          "visits": 0,
+          "pages": 0,
+          "epilogues": 2,
+          "totalMinutes": 58.5
+        },
+        {
+          "seed": 16,
+          "activeSeconds": 3450,
+          "visits": 0,
+          "pages": 0,
+          "epilogues": 2,
+          "totalMinutes": 58.5
+        },
+        {
+          "seed": 17,
+          "activeSeconds": 3450,
+          "visits": 0,
+          "pages": 0,
+          "epilogues": 2,
+          "totalMinutes": 58.5
+        },
+        {
+          "seed": 18,
+          "activeSeconds": 3450,
+          "visits": 0,
+          "pages": 0,
+          "epilogues": 2,
+          "totalMinutes": 58.5
+        },
+        {
+          "seed": 19,
+          "activeSeconds": 3450,
+          "visits": 0,
+          "pages": 0,
+          "epilogues": 2,
+          "totalMinutes": 58.5
+        },
+        {
+          "seed": 20,
+          "activeSeconds": 3450,
+          "visits": 0,
+          "pages": 0,
+          "epilogues": 2,
+          "totalMinutes": 58.5
+        }
+      ]
+    },
+    "attentif": {
+      "median": 75.42,
+      "p10": 75.35,
+      "p90": 76.17,
+      "sessionMedian": 5.46,
+      "runs": [
+        {
+          "seed": 1,
+          "activeSeconds": 3374,
+          "visits": 3,
+          "pages": 22,
+          "epilogues": 2,
+          "totalMinutes": 75.35
+        },
+        {
+          "seed": 2,
+          "activeSeconds": 3374,
+          "visits": 4,
+          "pages": 22,
+          "epilogues": 2,
+          "totalMinutes": 76.1
+        },
+        {
+          "seed": 3,
+          "activeSeconds": 3378.4,
+          "visits": 3,
+          "pages": 22,
+          "epilogues": 2,
+          "totalMinutes": 75.42
+        },
+        {
+          "seed": 4,
+          "activeSeconds": 3374,
+          "visits": 3,
+          "pages": 22,
+          "epilogues": 2,
+          "totalMinutes": 75.35
+        },
+        {
+          "seed": 5,
+          "activeSeconds": 3376.3,
+          "visits": 3,
+          "pages": 22,
+          "epilogues": 2,
+          "totalMinutes": 75.39
+        },
+        {
+          "seed": 6,
+          "activeSeconds": 3378.4,
+          "visits": 3,
+          "pages": 22,
+          "epilogues": 2,
+          "totalMinutes": 75.42
+        },
+        {
+          "seed": 7,
+          "activeSeconds": 3374,
+          "visits": 3,
+          "pages": 22,
+          "epilogues": 2,
+          "totalMinutes": 75.35
+        },
+        {
+          "seed": 8,
+          "activeSeconds": 3378.4,
+          "visits": 4,
+          "pages": 22,
+          "epilogues": 2,
+          "totalMinutes": 76.17
+        },
+        {
+          "seed": 9,
+          "activeSeconds": 3374,
+          "visits": 4,
+          "pages": 22,
+          "epilogues": 2,
+          "totalMinutes": 76.1
+        },
+        {
+          "seed": 10,
+          "activeSeconds": 3374,
+          "visits": 3,
+          "pages": 22,
+          "epilogues": 2,
+          "totalMinutes": 75.35
+        },
+        {
+          "seed": 11,
+          "activeSeconds": 3376.3,
+          "visits": 4,
+          "pages": 22,
+          "epilogues": 2,
+          "totalMinutes": 76.14
+        },
+        {
+          "seed": 12,
+          "activeSeconds": 3378.4,
+          "visits": 4,
+          "pages": 22,
+          "epilogues": 2,
+          "totalMinutes": 76.17
+        },
+        {
+          "seed": 13,
+          "activeSeconds": 3378.4,
+          "visits": 3,
+          "pages": 22,
+          "epilogues": 2,
+          "totalMinutes": 75.42
+        },
+        {
+          "seed": 14,
+          "activeSeconds": 3378.4,
+          "visits": 3,
+          "pages": 22,
+          "epilogues": 2,
+          "totalMinutes": 75.42
+        },
+        {
+          "seed": 15,
+          "activeSeconds": 3378.2,
+          "visits": 4,
+          "pages": 22,
+          "epilogues": 2,
+          "totalMinutes": 76.17
+        },
+        {
+          "seed": 16,
+          "activeSeconds": 3378.2,
+          "visits": 3,
+          "pages": 22,
+          "epilogues": 2,
+          "totalMinutes": 75.42
+        },
+        {
+          "seed": 17,
+          "activeSeconds": 3374,
+          "visits": 4,
+          "pages": 22,
+          "epilogues": 2,
+          "totalMinutes": 76.1
+        },
+        {
+          "seed": 18,
+          "activeSeconds": 3378.4,
+          "visits": 4,
+          "pages": 22,
+          "epilogues": 2,
+          "totalMinutes": 76.17
+        },
+        {
+          "seed": 19,
+          "activeSeconds": 3378.4,
+          "visits": 3,
+          "pages": 22,
+          "epilogues": 2,
+          "totalMinutes": 75.42
+        },
+        {
+          "seed": 20,
+          "activeSeconds": 3374,
+          "visits": 3,
+          "pages": 22,
+          "epilogues": 2,
+          "totalMinutes": 75.35
+        }
+      ]
+    },
+    "flâneur": {
+      "median": 85,
+      "p10": 85,
+      "p90": 85,
+      "sessionMedian": 6,
+      "runs": [
+        {
+          "seed": 1,
+          "activeSeconds": 5040,
+          "visits": 0,
+          "pages": 0,
+          "epilogues": 2,
+          "totalMinutes": 85
+        },
+        {
+          "seed": 2,
+          "activeSeconds": 5040,
+          "visits": 0,
+          "pages": 0,
+          "epilogues": 2,
+          "totalMinutes": 85
+        },
+        {
+          "seed": 3,
+          "activeSeconds": 5040,
+          "visits": 0,
+          "pages": 0,
+          "epilogues": 2,
+          "totalMinutes": 85
+        },
+        {
+          "seed": 4,
+          "activeSeconds": 5040,
+          "visits": 0,
+          "pages": 0,
+          "epilogues": 2,
+          "totalMinutes": 85
+        },
+        {
+          "seed": 5,
+          "activeSeconds": 5040,
+          "visits": 0,
+          "pages": 0,
+          "epilogues": 2,
+          "totalMinutes": 85
+        },
+        {
+          "seed": 6,
+          "activeSeconds": 5040,
+          "visits": 0,
+          "pages": 0,
+          "epilogues": 2,
+          "totalMinutes": 85
+        },
+        {
+          "seed": 7,
+          "activeSeconds": 5040,
+          "visits": 0,
+          "pages": 0,
+          "epilogues": 2,
+          "totalMinutes": 85
+        },
+        {
+          "seed": 8,
+          "activeSeconds": 5040,
+          "visits": 0,
+          "pages": 0,
+          "epilogues": 2,
+          "totalMinutes": 85
+        },
+        {
+          "seed": 9,
+          "activeSeconds": 5040,
+          "visits": 0,
+          "pages": 0,
+          "epilogues": 2,
+          "totalMinutes": 85
+        },
+        {
+          "seed": 10,
+          "activeSeconds": 5040,
+          "visits": 0,
+          "pages": 0,
+          "epilogues": 2,
+          "totalMinutes": 85
+        },
+        {
+          "seed": 11,
+          "activeSeconds": 5040,
+          "visits": 0,
+          "pages": 0,
+          "epilogues": 2,
+          "totalMinutes": 85
+        },
+        {
+          "seed": 12,
+          "activeSeconds": 5040,
+          "visits": 0,
+          "pages": 0,
+          "epilogues": 2,
+          "totalMinutes": 85
+        },
+        {
+          "seed": 13,
+          "activeSeconds": 5040,
+          "visits": 0,
+          "pages": 0,
+          "epilogues": 2,
+          "totalMinutes": 85
+        },
+        {
+          "seed": 14,
+          "activeSeconds": 5040,
+          "visits": 0,
+          "pages": 0,
+          "epilogues": 2,
+          "totalMinutes": 85
+        },
+        {
+          "seed": 15,
+          "activeSeconds": 5040,
+          "visits": 0,
+          "pages": 0,
+          "epilogues": 2,
+          "totalMinutes": 85
+        },
+        {
+          "seed": 16,
+          "activeSeconds": 5040,
+          "visits": 0,
+          "pages": 0,
+          "epilogues": 2,
+          "totalMinutes": 85
+        },
+        {
+          "seed": 17,
+          "activeSeconds": 5040,
+          "visits": 0,
+          "pages": 0,
+          "epilogues": 2,
+          "totalMinutes": 85
+        },
+        {
+          "seed": 18,
+          "activeSeconds": 5040,
+          "visits": 0,
+          "pages": 0,
+          "epilogues": 2,
+          "totalMinutes": 85
+        },
+        {
+          "seed": 19,
+          "activeSeconds": 5040,
+          "visits": 0,
+          "pages": 0,
+          "epilogues": 2,
+          "totalMinutes": 85
+        },
+        {
+          "seed": 20,
+          "activeSeconds": 5040,
+          "visits": 0,
+          "pages": 0,
+          "epilogues": 2,
+          "totalMinutes": 85
+        }
+      ]
+    }
+  }
+}

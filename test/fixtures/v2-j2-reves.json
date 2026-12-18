@@ -1,0 +1,233 @@
+{
+  "version": 2,
+  "minutes": 2670,
+  "activeSeconds": 480.0000000000364,
+  "week": 1,
+  "weekDay": 2,
+  "surprises": [
+    null,
+    "court",
+    "human",
+    "race",
+    null,
+    "human",
+    null
+  ],
+  "evening": true,
+  "wild": {
+    "seen": [
+      "stack",
+      "rocket"
+    ],
+    "best": {
+      "stack": {
+        "stars": 3,
+        "score": 11
+      },
+      "rocket": {
+        "stars": 2,
+        "score": 14
+      }
+    }
+  },
+  "ended": false,
+  "applied": {
+    "w1-d1-shadow": true,
+    "w1-d1-wild-stack": true,
+    "w1-d2-court": true,
+    "w1-d2-rest": true,
+    "w1-d2-feather": true,
+    "w1-d2-wild-rocket": true
+  },
+  "appointmentDone": true,
+  "helpTarget": null,
+  "firstPlayer": null,
+  "trust": 30,
+  "unlocked": {
+    "wash": false,
+    "cuddle": false
+  },
+  "availableSeconds": 0,
+  "missedEvenings": 0,
+  "shared": true,
+  "cats": [
+    {
+      "skin": "miso",
+      "name": "Miso",
+      "room": "salon",
+      "x": 1040,
+      "y": 616,
+      "dir": -1,
+      "stand": null,
+      "pose": "idle",
+      "idle": 0,
+      "phase": 138.14132806378777,
+      "steps": [],
+      "task": null,
+      "done": [
+        "water",
+        "perch",
+        "butterfly"
+      ],
+      "lastDreams": [
+        "perch",
+        "butterfly"
+      ],
+      "progress": {
+        "salon": 0,
+        "terrasse": 0
+      },
+      "stats": {
+        "food": 40.999999999989356,
+        "water": 39.99999999999523,
+        "energy": 100,
+        "play": 86.10000000001278,
+        "calm": 93.9866666666722
+      },
+      "dreams": [
+        "water",
+        "perch",
+        "butterfly"
+      ],
+      "look": null
+    },
+    {
+      "skin": "plume",
+      "name": "Plume",
+      "room": "terrasse",
+      "x": 598,
+      "y": 590,
+      "dir": 1,
+      "stand": null,
+      "pose": "idle",
+      "idle": 0,
+      "phase": 18.45565484239959,
+      "steps": [],
+      "task": null,
+      "done": [
+        "water",
+        "sofa",
+        "bench"
+      ],
+      "lastDreams": [
+        "sofa",
+        "bench"
+      ],
+      "progress": {
+        "salon": 0,
+        "terrasse": 0
+      },
+      "stats": {
+        "food": 57.000000000012086,
+        "water": 63.00000000000975,
+        "energy": 100,
+        "play": 78.56000000002706,
+        "calm": 93.9866666666722
+      },
+      "dreams": [
+        "water",
+        "sofa",
+        "bench"
+      ],
+      "look": null
+    }
+  ],
+  "active": 1,
+  "marks": {
+    "scratch": {
+      "skin": "miso",
+      "expiresAt": 562.5476190476486
+    }
+  },
+  "album": {
+    "mouse": {
+      "name": "Miso",
+      "skin": "miso",
+      "week": 1,
+      "day": 1
+    },
+    "wishes": {
+      "name": "Miso",
+      "skin": "miso",
+      "week": 1,
+      "day": 1
+    },
+    "trail": {
+      "name": "Plume",
+      "skin": "plume",
+      "week": 1,
+      "day": 1
+    },
+    "filature": {
+      "name": "Plume",
+      "skin": "plume",
+      "week": 1,
+      "day": 1
+    },
+    "court": {
+      "name": "Plume",
+      "skin": "plume",
+      "week": 1,
+      "day": 2
+    },
+    "gorgee": {
+      "name": "Miso",
+      "skin": "miso",
+      "week": 1,
+      "day": 2
+    },
+    "high": {
+      "name": "Miso",
+      "skin": "miso",
+      "week": 1,
+      "day": 2
+    },
+    "butterfly": {
+      "name": "Miso",
+      "skin": "miso",
+      "week": 1,
+      "day": 2
+    },
+    "politesse": {
+      "name": "Plume",
+      "skin": "plume",
+      "week": 1,
+      "day": 2
+    },
+    "piste": {
+      "name": "Plume",
+      "skin": "plume",
+      "week": 1,
+      "day": 2
+    }
+  },
+  "mouse": 360,
+  "mouseBag": [
+    610,
+    1230
+  ],
+  "mousePending": false,
+  "misses": {},
+  "j1": "follow",
+  "feather": {
+    "variant": "follow",
+    "touches": 0
+  },
+  "race": {
+    "count": 0,
+    "shortcut": false
+  },
+  "court": {
+    "favorite": "ball",
+    "visits": 1
+  },
+  "human": {
+    "firstGesture": null,
+    "visits": 0,
+    "ball": null,
+    "hat": null
+  },
+  "muted": false,
+  "partner": null,
+  "surpriseSkin": "plume"
+}

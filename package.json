@@ -1,0 +1,25 @@
+{
+  "name": "velours",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "setup": "npm ci && npx playwright install chromium",
+    "test": "node --test test/*.test.js tools/*.test.mjs",
+    "prebuild": "mkdir -p dist",
+    "build": "node assemble.mjs dist/Velours.html",
+    "pwa": "npm run build && node tools/pwa.mjs",
+    "pwa:check": "node tools/pwa-check.mjs",
+    "smoke": "node test/smoke.mjs",
+    "press": "node tools/cover.mjs",
+    "package": "node tools/package.mjs",
+    "duration": "node tools/duration.mjs",
+    "perf": "node tools/perf.mjs",
+    "shots": "node tools/shots.mjs",
+    "gif": "node tools/gif.mjs",
+    "gif:dream": "node tools/gif.mjs --dream"
+  },
+  "devDependencies": {
+    "acorn": "^8.19.2",
+    "playwright": "^1.66.0"
+  }
+}

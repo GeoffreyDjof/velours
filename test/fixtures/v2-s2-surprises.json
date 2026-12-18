@@ -1,0 +1,298 @@
+{
+  "version": 2,
+  "minutes": 13380,
+  "activeSeconds": 2164.7999999991225,
+  "week": 2,
+  "weekDay": 3,
+  "surprises": [
+    "court",
+    "human",
+    "race",
+    "human",
+    "court",
+    "race",
+    "court"
+  ],
+  "evening": false,
+  "ended": false,
+  "applied": {
+    "w1-d1-shadow": true,
+    "w1-d2-court": true,
+    "w1-d2-rest": true,
+    "w1-d2-feather": true,
+    "w1-d3-human": true,
+    "w1-d3-rest": true,
+    "w1-d3-rain": true,
+    "w1-d4-race": true,
+    "w1-d4-play": true,
+    "w1-d4-rest": true,
+    "w1-d4-bell": true,
+    "w1-d5-rest": true,
+    "w1-d5-coo": true,
+    "w1-d6-human": true,
+    "w1-d6-rest": true,
+    "w1-d6-thunder": true,
+    "w1-d7-rest": true,
+    "w1-d7-pair": true,
+    "w2-d1-court": true,
+    "w2-d1-shadow": true,
+    "w2-d1-rest": true,
+    "w2-d2-human": true,
+    "w2-d2-rest": true,
+    "w2-d2-feather": true
+  },
+  "appointmentDone": false,
+  "helpTarget": null,
+  "firstPlayer": null,
+  "trust": 70,
+  "unlocked": {
+    "wash": true,
+    "cuddle": true
+  },
+  "availableSeconds": 0,
+  "missedEvenings": 0,
+  "shared": false,
+  "cats": [
+    {
+      "skin": "miso",
+      "name": "Miso",
+      "room": "salon",
+      "x": 1040,
+      "y": 616,
+      "dir": -1,
+      "stand": null,
+      "pose": "idle",
+      "idle": 0,
+      "phase": 40.86275457513749,
+      "steps": [
+        {
+          "x": 481,
+          "y": 623,
+          "mode": "walk",
+          "dir": 1,
+          "watchFlag": true
+        }
+      ],
+      "task": null,
+      "done": [],
+      "lastDreams": [
+        "perch",
+        "bench"
+      ],
+      "progress": {
+        "salon": 0,
+        "terrasse": 0
+      },
+      "stats": {
+        "food": 46.759999999958076,
+        "water": 35.67999999998283,
+        "energy": 100,
+        "play": 85.68000000001302,
+        "calm": 93.75333333333901
+      },
+      "dreams": [
+        "water",
+        "perch",
+        "bench"
+      ],
+      "look": null
+    },
+    {
+      "skin": "plume",
+      "name": "Plume",
+      "room": "terrasse",
+      "x": 598,
+      "y": 590,
+      "dir": 1,
+      "stand": null,
+      "pose": "idle",
+      "idle": 0,
+      "phase": 18.45565484239959,
+      "steps": [],
+      "task": null,
+      "done": [],
+      "lastDreams": [
+        "track",
+        "butterfly"
+      ],
+      "progress": {
+        "salon": 0,
+        "terrasse": 0
+      },
+      "stats": {
+        "food": 62.76000000005082,
+        "water": 58.68000000004237,
+        "energy": 100,
+        "play": 81.09333333335977,
+        "calm": 93.75333333333901
+      },
+      "dreams": [
+        "water",
+        "track",
+        "butterfly"
+      ],
+      "look": null
+    }
+  ],
+  "active": 1,
+  "marks": {},
+  "album": {
+    "mouse": {
+      "name": "Miso",
+      "skin": "miso",
+      "week": 1,
+      "day": 1
+    },
+    "wishes": {
+      "name": "Miso",
+      "skin": "miso",
+      "week": 1,
+      "day": 1
+    },
+    "trail": {
+      "name": "Plume",
+      "skin": "plume",
+      "week": 1,
+      "day": 1
+    },
+    "filature": {
+      "name": "Plume",
+      "skin": "plume",
+      "week": 1,
+      "day": 1
+    },
+    "court": {
+      "name": "Plume",
+      "skin": "plume",
+      "week": 1,
+      "day": 2
+    },
+    "gorgee": {
+      "name": "Miso",
+      "skin": "miso",
+      "week": 1,
+      "day": 2
+    },
+    "high": {
+      "name": "Miso",
+      "skin": "miso",
+      "week": 1,
+      "day": 2
+    },
+    "butterfly": {
+      "name": "Miso",
+      "skin": "miso",
+      "week": 1,
+      "day": 2
+    },
+    "politesse": {
+      "name": "Plume",
+      "skin": "plume",
+      "week": 1,
+      "day": 2
+    },
+    "piste": {
+      "name": "Plume",
+      "skin": "plume",
+      "week": 1,
+      "day": 2
+    },
+    "human": {
+      "name": "Plume",
+      "skin": "plume",
+      "week": 1,
+      "day": 3
+    },
+    "bird": {
+      "name": "Miso",
+      "skin": "miso",
+      "week": 1,
+      "day": 3
+    },
+    "au-sec": {
+      "name": "Plume",
+      "skin": "plume",
+      "week": 1,
+      "day": 3
+    },
+    "chase": {
+      "name": "Plume",
+      "skin": "plume",
+      "week": 1,
+      "day": 4
+    },
+    "race": {
+      "name": "Plume",
+      "skin": "plume",
+      "week": 1,
+      "day": 4
+    },
+    "box": {
+      "name": "Miso",
+      "skin": "miso",
+      "week": 1,
+      "day": 4
+    },
+    "courage": {
+      "name": "Plume",
+      "skin": "plume",
+      "week": 1,
+      "day": 4
+    },
+    "feather": {
+      "name": "Plume",
+      "skin": "plume",
+      "week": 1,
+      "day": 5
+    },
+    "signature": {
+      "name": "Plume",
+      "skin": "plume",
+      "week": 1,
+      "day": 5
+    },
+    "vigie": {
+      "name": "Plume",
+      "skin": "plume",
+      "week": 1,
+      "day": 6
+    },
+    "recensement": {
+      "name": "Plume",
+      "skin": "plume",
+      "week": 1,
+      "day": 7
+    },
+    "sign": {
+      "name": "Miso",
+      "skin": "miso",
+      "week": 2,
+      "day": 2
+    }
+  },
+  "mouse": 1230,
+  "mouseBag": [
+    1090,
+    360
+  ],
+  "mousePending": false,
+  "misses": {},
+  "j1": "follow",
+  "feather": null,
+  "race": {
+    "count": 1,
+    "shortcut": false
+  },
+  "court": {
+    "favorite": "ball",
+    "visits": 2
+  },
+  "human": {
+    "firstGesture": "paw",
+    "visits": 1,
+    "ball": null,
+    "hat": null
+  },
+  "muted": false,
+  "partner": null
+}
